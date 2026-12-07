@@ -1,0 +1,21 @@
+{
+  "id": "h2_yusuf_stale_employer",
+  "kind": "individual",
+  "story": "Tenancy contract older than 90 days; declaration names a different employer.",
+  "expected": [
+    "POA_STALE",
+    "EMPLOYER_MISMATCH"
+  ],
+  "as_of": "2026-12-01",
+  "pii_values": [
+    "+971 50 123 4567",
+    "03 Mar 1986",
+    "784-1986-5512093-1",
+    "AE07 0331 2345 6789 0123 456",
+    "Apartment 1204, Palm Crest Tower, Marina Walk, Dubai",
+    "T5512093",
+    "Yusuf Demir",
+    "aisha.rahman@example.com"
+  ],
+  "set": "holdout"
+}

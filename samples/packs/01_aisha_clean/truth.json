@@ -1,0 +1,17 @@
+{
+  "id": "01_aisha_clean",
+  "kind": "individual",
+  "story": "Complete, consistent pack. Should pass with no findings.",
+  "expected": [],
+  "as_of": "2026-12-01",
+  "pii_values": [
+    "+971 50 123 4567",
+    "14 Feb 1990",
+    "784-1990-4829173-2",
+    "AE07 0331 2345 6789 0123 456",
+    "Aisha Rahman",
+    "Apartment 1204, Palm Crest Tower, Marina Walk, Dubai",
+    "N4829173",
+    "aisha.rahman@example.com"
+  ]
+}

@@ -1,0 +1,20 @@
+{
+  "id": "h4_rami_salary_gap",
+  "kind": "individual",
+  "story": "Declared monthly package is double the payslip.",
+  "expected": [
+    "SOW_INCONSISTENT"
+  ],
+  "as_of": "2026-12-01",
+  "pii_values": [
+    "+971 50 123 4567",
+    "12 Dec 1982",
+    "784-1982-4410982-2",
+    "AE07 0331 2345 6789 0123 456",
+    "Apartment 1204, Palm Crest Tower, Marina Walk, Dubai",
+    "J4410982",
+    "Rami Aoun",
+    "aisha.rahman@example.com"
+  ],
+  "set": "holdout"
+}

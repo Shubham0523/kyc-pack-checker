@@ -1,0 +1,21 @@
+{
+  "id": "h5_lina_dob",
+  "kind": "individual",
+  "story": "ID card date of birth is one year off.",
+  "expected": [
+    "DOB_MISMATCH"
+  ],
+  "as_of": "2026-12-01",
+  "pii_values": [
+    "+971 50 123 4567",
+    "07 Mar 1991",
+    "07 Mar 1992",
+    "784-1991-3301827-9",
+    "AE07 0331 2345 6789 0123 456",
+    "Apartment 1204, Palm Crest Tower, Marina Walk, Dubai",
+    "Lina Sabbagh",
+    "Q3301827",
+    "aisha.rahman@example.com"
+  ],
+  "set": "holdout"
+}

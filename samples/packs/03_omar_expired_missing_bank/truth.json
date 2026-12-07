@@ -1,0 +1,20 @@
+{
+  "id": "03_omar_expired_missing_bank",
+  "kind": "individual",
+  "story": "Passport expired in October; no bank statement in the pack.",
+  "expected": [
+    "ID_EXPIRED",
+    "DOC_MISSING:bank_statement"
+  ],
+  "as_of": "2026-12-01",
+  "pii_values": [
+    "+971 50 123 4567",
+    "21 Mar 1985",
+    "784-1985-2210987-4",
+    "AE07 0331 2345 6789 0123 456",
+    "Apartment 1204, Palm Crest Tower, Marina Walk, Dubai",
+    "K2210987",
+    "Omar Khalil",
+    "aisha.rahman@example.com"
+  ]
+}

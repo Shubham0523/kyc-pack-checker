@@ -1,0 +1,20 @@
+{
+  "id": "09_priya_address_mismatch",
+  "kind": "individual",
+  "story": "Utility bill is for a different address from the application.",
+  "expected": [
+    "ADDRESS_MISMATCH"
+  ],
+  "as_of": "2026-12-01",
+  "pii_values": [
+    "+971 50 123 4567",
+    "05 Jul 1994",
+    "784-1994-3349021-8",
+    "AE07 0331 2345 6789 0123 456",
+    "Apartment 1204, Palm Crest Tower, Marina Walk, Dubai",
+    "Priya Nair",
+    "Villa 18, Street 4, Al Barsha South, Dubai",
+    "Z3349021",
+    "aisha.rahman@example.com"
+  ]
+}

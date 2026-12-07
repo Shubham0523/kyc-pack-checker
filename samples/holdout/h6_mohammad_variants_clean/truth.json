@@ -1,0 +1,20 @@
+{
+  "id": "h6_mohammad_variants_clean",
+  "kind": "individual",
+  "story": "Transliteration and abbreviation differences only.",
+  "expected": [],
+  "as_of": "2026-12-01",
+  "pii_values": [
+    "+971 50 123 4567",
+    "25 Jul 1989",
+    "784-1989-7781203-4",
+    "AE07 0331 2345 6789 0123 456",
+    "Apartment 15, Building 3, Example Gardens, Dubai",
+    "Apt 15, Bldg 3, Example Gardens, Dubai",
+    "Mohammad Siddiqui",
+    "Mohammed Siddiqui",
+    "S7781203",
+    "aisha.rahman@example.com"
+  ],
+  "set": "holdout"
+}

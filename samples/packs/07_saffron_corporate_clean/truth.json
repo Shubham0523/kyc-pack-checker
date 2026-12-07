@@ -1,0 +1,16 @@
+{
+  "id": "07_saffron_corporate_clean",
+  "kind": "corporate",
+  "story": "Corporate client, two beneficial owners, both identified. Should pass.",
+  "expected": [],
+  "as_of": "2026-12-01",
+  "pii_values": [
+    "02 Oct 1979",
+    "11 May 1981",
+    "AE45 0441 9988 7766 5544 332",
+    "G7788990",
+    "Karim Aziz",
+    "L4455667",
+    "Rania Saleh"
+  ]
+}

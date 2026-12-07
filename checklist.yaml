@@ -1,0 +1,33 @@
+# Onboarding checklist used by the checker.
+# Loosely modelled on common KYC practice for wealth managers (identity,
+# address, source of wealth, PEP, sanctions, beneficial owners). It is a demo
+# configuration, not legal or regulatory advice. Edit it to match your policy.
+
+as_of: "2026-12-01"          # date the pack is reviewed against (override with --as-of)
+
+required_documents:
+  individual: [application, passport, emirates_id, proof_of_address, bank_statement, salary_certificate, source_of_wealth]
+  corporate: [application, trade_licence, ubo_register, bank_statement]
+
+rules:
+  proof_of_address_max_age_days: 90
+  ubo_threshold_pct: 25        # owners at or above this need an ID document in the pack
+  name_match_min: 88           # fuzzy score (0-100) for names to count as the same person
+  address_match_min: 85
+  employer_match_min: 85
+  salary_tolerance_pct: 10     # stated salary vs certificate
+  watchlist_match_min: 88
+
+severity:
+  DOC_MISSING: blocker
+  ID_EXPIRED: blocker
+  LICENCE_EXPIRED: blocker
+  UBO_ID_MISSING: blocker
+  SANCTIONS_POSSIBLE_MATCH: blocker
+  POA_STALE: high
+  NAME_MISMATCH: high
+  DOB_MISMATCH: high
+  ADDRESS_MISMATCH: high
+  EMPLOYER_MISMATCH: high
+  SOW_INCONSISTENT: high
+  PEP_EDD: review

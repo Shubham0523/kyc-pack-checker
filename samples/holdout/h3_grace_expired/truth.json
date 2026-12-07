@@ -1,0 +1,20 @@
+{
+  "id": "h3_grace_expired",
+  "kind": "individual",
+  "story": "Passport expired.",
+  "expected": [
+    "ID_EXPIRED"
+  ],
+  "as_of": "2026-12-01",
+  "pii_values": [
+    "+971 50 123 4567",
+    "19 Sep 1990",
+    "784-1990-8812309-5",
+    "AE07 0331 2345 6789 0123 456",
+    "Apartment 1204, Palm Crest Tower, Marina Walk, Dubai",
+    "Grace Mwangi",
+    "W8812309",
+    "aisha.rahman@example.com"
+  ],
+  "set": "holdout"
+}

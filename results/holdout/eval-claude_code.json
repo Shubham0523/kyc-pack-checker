@@ -1,0 +1,107 @@
+{
+  "provider": "claude_code",
+  "packs": 6,
+  "seeded_issues": 5,
+  "caught": 5,
+  "missed": 0,
+  "false_alarms": 0,
+  "precision": 1.0,
+  "recall": 1.0,
+  "clean_packs_passed": 2,
+  "clean_packs": 2,
+  "outbound_llm_payloads": 10,
+  "raw_pii_values_in_payloads": 0,
+  "avg_seconds_per_pack": 9.853,
+  "rows": [
+    {
+      "pack": "h1_nadia_clean",
+      "expected": [],
+      "found": [],
+      "missed": [],
+      "extra": [],
+      "status": "ready for review",
+      "seconds": 7.872,
+      "llm_calls": 1,
+      "pii_replacements": 20,
+      "leaked_values": 0
+    },
+    {
+      "pack": "h2_yusuf_stale_employer",
+      "expected": [
+        "EMPLOYER_MISMATCH",
+        "POA_STALE"
+      ],
+      "found": [
+        "EMPLOYER_MISMATCH",
+        "POA_STALE"
+      ],
+      "missed": [],
+      "extra": [],
+      "status": "needs info",
+      "seconds": 11.293,
+      "llm_calls": 2,
+      "pii_replacements": 20,
+      "leaked_values": 0
+    },
+    {
+      "pack": "h3_grace_expired",
+      "expected": [
+        "ID_EXPIRED"
+      ],
+      "found": [
+        "ID_EXPIRED"
+      ],
+      "missed": [],
+      "extra": [],
+      "status": "blocked",
+      "seconds": 10.851,
+      "llm_calls": 2,
+      "pii_replacements": 20,
+      "leaked_values": 0
+    },
+    {
+      "pack": "h4_rami_salary_gap",
+      "expected": [
+        "SOW_INCONSISTENT"
+      ],
+      "found": [
+        "SOW_INCONSISTENT"
+      ],
+      "missed": [],
+      "extra": [],
+      "status": "needs info",
+      "seconds": 10.818,
+      "llm_calls": 2,
+      "pii_replacements": 20,
+      "leaked_values": 0
+    },
+    {
+      "pack": "h5_lina_dob",
+      "expected": [
+        "DOB_MISMATCH"
+      ],
+      "found": [
+        "DOB_MISMATCH"
+      ],
+      "missed": [],
+      "extra": [],
+      "status": "needs info",
+      "seconds": 10.651,
+      "llm_calls": 2,
+      "pii_replacements": 20,
+      "leaked_values": 0
+    },
+    {
+      "pack": "h6_mohammad_variants_clean",
+      "expected": [],
+      "found": [],
+      "missed": [],
+      "extra": [],
+      "status": "ready for review",
+      "seconds": 7.633,
+      "llm_calls": 1,
+      "pii_replacements": 20,
+      "leaked_values": 0
+    }
+  ]
+}

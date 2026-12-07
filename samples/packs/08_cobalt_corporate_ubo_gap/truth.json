@@ -1,0 +1,19 @@
+{
+  "id": "08_cobalt_corporate_ubo_gap",
+  "kind": "corporate",
+  "story": "Licence expired; a 45% beneficial owner has no passport in the pack.",
+  "expected": [
+    "LICENCE_EXPIRED",
+    "UBO_ID_MISSING"
+  ],
+  "as_of": "2026-12-01",
+  "pii_values": [
+    "15 Jun 1983",
+    "23 Jan 1970",
+    "AE88 0551 1122 3344 5566 778",
+    "B1029384",
+    "Elena Petrova",
+    "James Whitford",
+    "R5647382"
+  ]
+}

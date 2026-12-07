@@ -1,0 +1,18 @@
+{
+  "id": "10_fatima_variants_clean",
+  "kind": "individual",
+  "story": "Harmless formatting differences only: surname-first passport, 'L.L.C.' vs 'LLC', 'Apt' vs 'Apartment'. Should pass.",
+  "expected": [],
+  "as_of": "2026-12-01",
+  "pii_values": [
+    "+971 50 123 4567",
+    "17 Aug 1996",
+    "784-1996-1182736-9",
+    "AE07 0331 2345 6789 0123 456",
+    "Apartment 1204, Palm Crest Tower, Marina Walk, Dubai",
+    "Apt 1204, Palm Crest Tower, Marina Walk, Dubai",
+    "Fatima Al Mansoori",
+    "M1182736",
+    "aisha.rahman@example.com"
+  ]
+}

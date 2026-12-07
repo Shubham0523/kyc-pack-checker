@@ -1,0 +1,20 @@
+{
+  "id": "11_daniel_name_mismatch",
+  "kind": "individual",
+  "story": "Surname on the passport differs from the application and other documents.",
+  "expected": [
+    "NAME_MISMATCH"
+  ],
+  "as_of": "2026-12-01",
+  "pii_values": [
+    "+971 50 123 4567",
+    "26 Jan 1987",
+    "784-1987-0928374-6",
+    "A0928374",
+    "AE07 0331 2345 6789 0123 456",
+    "Apartment 1204, Palm Crest Tower, Marina Walk, Dubai",
+    "Daniel Okafor",
+    "Daniel Okonkwo",
+    "aisha.rahman@example.com"
+  ]
+}

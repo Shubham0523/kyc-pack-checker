@@ -1,0 +1,155 @@
+{
+  "provider": "offline",
+  "packs": 6,
+  "seeded_issues": 5,
+  "caught": 0,
+  "missed": 5,
+  "false_alarms": 18,
+  "precision": 0.0,
+  "recall": 0.0,
+  "clean_packs_passed": 0,
+  "clean_packs": 2,
+  "outbound_llm_payloads": 0,
+  "raw_pii_values_in_payloads": 0,
+  "avg_seconds_per_pack": 0.008,
+  "rows": [
+    {
+      "pack": "h1_nadia_clean",
+      "expected": [],
+      "found": [
+        "DOC_MISSING:bank_statement",
+        "DOC_MISSING:emirates_id",
+        "DOC_MISSING:source_of_wealth"
+      ],
+      "missed": [],
+      "extra": [
+        "DOC_MISSING:bank_statement",
+        "DOC_MISSING:emirates_id",
+        "DOC_MISSING:source_of_wealth"
+      ],
+      "status": "blocked",
+      "seconds": 0.011,
+      "llm_calls": 0,
+      "pii_replacements": 20,
+      "leaked_values": 0
+    },
+    {
+      "pack": "h2_yusuf_stale_employer",
+      "expected": [
+        "EMPLOYER_MISMATCH",
+        "POA_STALE"
+      ],
+      "found": [
+        "DOC_MISSING:bank_statement",
+        "DOC_MISSING:emirates_id",
+        "DOC_MISSING:source_of_wealth"
+      ],
+      "missed": [
+        "EMPLOYER_MISMATCH",
+        "POA_STALE"
+      ],
+      "extra": [
+        "DOC_MISSING:bank_statement",
+        "DOC_MISSING:emirates_id",
+        "DOC_MISSING:source_of_wealth"
+      ],
+      "status": "blocked",
+      "seconds": 0.008,
+      "llm_calls": 0,
+      "pii_replacements": 20,
+      "leaked_values": 0
+    },
+    {
+      "pack": "h3_grace_expired",
+      "expected": [
+        "ID_EXPIRED"
+      ],
+      "found": [
+        "DOC_MISSING:bank_statement",
+        "DOC_MISSING:emirates_id",
+        "DOC_MISSING:source_of_wealth"
+      ],
+      "missed": [
+        "ID_EXPIRED"
+      ],
+      "extra": [
+        "DOC_MISSING:bank_statement",
+        "DOC_MISSING:emirates_id",
+        "DOC_MISSING:source_of_wealth"
+      ],
+      "status": "blocked",
+      "seconds": 0.008,
+      "llm_calls": 0,
+      "pii_replacements": 20,
+      "leaked_values": 0
+    },
+    {
+      "pack": "h4_rami_salary_gap",
+      "expected": [
+        "SOW_INCONSISTENT"
+      ],
+      "found": [
+        "DOC_MISSING:bank_statement",
+        "DOC_MISSING:emirates_id",
+        "DOC_MISSING:source_of_wealth"
+      ],
+      "missed": [
+        "SOW_INCONSISTENT"
+      ],
+      "extra": [
+        "DOC_MISSING:bank_statement",
+        "DOC_MISSING:emirates_id",
+        "DOC_MISSING:source_of_wealth"
+      ],
+      "status": "blocked",
+      "seconds": 0.007,
+      "llm_calls": 0,
+      "pii_replacements": 20,
+      "leaked_values": 0
+    },
+    {
+      "pack": "h5_lina_dob",
+      "expected": [
+        "DOB_MISMATCH"
+      ],
+      "found": [
+        "DOC_MISSING:bank_statement",
+        "DOC_MISSING:emirates_id",
+        "DOC_MISSING:source_of_wealth"
+      ],
+      "missed": [
+        "DOB_MISMATCH"
+      ],
+      "extra": [
+        "DOC_MISSING:bank_statement",
+        "DOC_MISSING:emirates_id",
+        "DOC_MISSING:source_of_wealth"
+      ],
+      "status": "blocked",
+      "seconds": 0.008,
+      "llm_calls": 0,
+      "pii_replacements": 20,
+      "leaked_values": 0
+    },
+    {
+      "pack": "h6_mohammad_variants_clean",
+      "expected": [],
+      "found": [
+        "DOC_MISSING:bank_statement",
+        "DOC_MISSING:emirates_id",
+        "DOC_MISSING:source_of_wealth"
+      ],
+      "missed": [],
+      "extra": [
+        "DOC_MISSING:bank_statement",
+        "DOC_MISSING:emirates_id",
+        "DOC_MISSING:source_of_wealth"
+      ],
+      "status": "blocked",
+      "seconds": 0.008,
+      "llm_calls": 0,
+      "pii_replacements": 20,
+      "leaked_values": 0
+    }
+  ]
+}

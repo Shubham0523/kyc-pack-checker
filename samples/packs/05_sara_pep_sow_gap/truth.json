@@ -1,0 +1,20 @@
+{
+  "id": "05_sara_pep_sow_gap",
+  "kind": "individual",
+  "story": "Client declares PEP status; the source-of-wealth letter states a salary double the salary certificate.",
+  "expected": [
+    "PEP_EDD",
+    "SOW_INCONSISTENT"
+  ],
+  "as_of": "2026-12-01",
+  "pii_values": [
+    "+971 50 123 4567",
+    "30 Apr 1979",
+    "784-1979-6612390-5",
+    "AE07 0331 2345 6789 0123 456",
+    "Apartment 1204, Palm Crest Tower, Marina Walk, Dubai",
+    "H6612390",
+    "Sara Haddad",
+    "aisha.rahman@example.com"
+  ]
+}

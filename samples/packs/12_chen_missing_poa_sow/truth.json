@@ -1,0 +1,20 @@
+{
+  "id": "12_chen_missing_poa_sow",
+  "kind": "individual",
+  "story": "No proof of address and no source-of-wealth letter.",
+  "expected": [
+    "DOC_MISSING:proof_of_address",
+    "DOC_MISSING:source_of_wealth"
+  ],
+  "as_of": "2026-12-01",
+  "pii_values": [
+    "+971 50 123 4567",
+    "08 Sep 1983",
+    "784-1983-7654321-0",
+    "AE07 0331 2345 6789 0123 456",
+    "Apartment 1204, Palm Crest Tower, Marina Walk, Dubai",
+    "E7654321",
+    "Wei Chen",
+    "aisha.rahman@example.com"
+  ]
+}

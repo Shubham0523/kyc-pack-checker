@@ -1,0 +1,22 @@
+{
+  "id": "04_mohammed_dob_mismatch",
+  "kind": "individual",
+  "story": "Name is transliterated differently across documents (Mohammed / Mohamed), which is fine; the date of birth on the ID card does not match.",
+  "expected": [
+    "DOB_MISMATCH"
+  ],
+  "as_of": "2026-12-01",
+  "pii_values": [
+    "+971 50 123 4567",
+    "09 Nov 1992",
+    "19 Nov 1992",
+    "784-1992-5590213-7",
+    "AE07 0331 2345 6789 0123 456",
+    "Apartment 1204, Palm Crest Tower, Marina Walk, Dubai",
+    "F5590213",
+    "Mohamed Al Farsi",
+    "Mohamed Al-Farsi",
+    "Mohammed Al Farsi",
+    "aisha.rahman@example.com"
+  ]
+}

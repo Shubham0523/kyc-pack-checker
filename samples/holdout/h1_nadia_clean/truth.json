@@ -1,0 +1,18 @@
+{
+  "id": "h1_nadia_clean",
+  "kind": "individual",
+  "story": "Clean pack, different templates.",
+  "expected": [],
+  "as_of": "2026-12-01",
+  "pii_values": [
+    "+971 50 123 4567",
+    "22 May 1991",
+    "784-1991-1203948-3",
+    "AE07 0331 2345 6789 0123 456",
+    "C1203948",
+    "Flat 702, Example Heights, JLT Cluster Q, Dubai",
+    "Nadia Karam",
+    "aisha.rahman@example.com"
+  ],
+  "set": "holdout"
+}

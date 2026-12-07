@@ -1,0 +1,207 @@
+{
+  "provider": "offline",
+  "packs": 12,
+  "seeded_issues": 14,
+  "caught": 14,
+  "missed": 0,
+  "false_alarms": 0,
+  "precision": 1.0,
+  "recall": 1.0,
+  "clean_packs_passed": 3,
+  "clean_packs": 3,
+  "outbound_llm_payloads": 0,
+  "raw_pii_values_in_payloads": 0,
+  "avg_seconds_per_pack": 0.008,
+  "rows": [
+    {
+      "pack": "01_aisha_clean",
+      "expected": [],
+      "found": [],
+      "missed": [],
+      "extra": [],
+      "status": "ready for review",
+      "seconds": 0.012,
+      "llm_calls": 0,
+      "pii_replacements": 21,
+      "leaked_values": 0
+    },
+    {
+      "pack": "02_layla_stale_address_employer",
+      "expected": [
+        "EMPLOYER_MISMATCH",
+        "POA_STALE"
+      ],
+      "found": [
+        "EMPLOYER_MISMATCH",
+        "POA_STALE"
+      ],
+      "missed": [],
+      "extra": [],
+      "status": "needs info",
+      "seconds": 0.008,
+      "llm_calls": 0,
+      "pii_replacements": 20,
+      "leaked_values": 0
+    },
+    {
+      "pack": "03_omar_expired_missing_bank",
+      "expected": [
+        "DOC_MISSING:bank_statement",
+        "ID_EXPIRED"
+      ],
+      "found": [
+        "DOC_MISSING:bank_statement",
+        "ID_EXPIRED"
+      ],
+      "missed": [],
+      "extra": [],
+      "status": "blocked",
+      "seconds": 0.007,
+      "llm_calls": 0,
+      "pii_replacements": 19,
+      "leaked_values": 0
+    },
+    {
+      "pack": "04_mohammed_dob_mismatch",
+      "expected": [
+        "DOB_MISMATCH"
+      ],
+      "found": [
+        "DOB_MISMATCH"
+      ],
+      "missed": [],
+      "extra": [],
+      "status": "needs info",
+      "seconds": 0.008,
+      "llm_calls": 0,
+      "pii_replacements": 21,
+      "leaked_values": 0
+    },
+    {
+      "pack": "05_sara_pep_sow_gap",
+      "expected": [
+        "PEP_EDD",
+        "SOW_INCONSISTENT"
+      ],
+      "found": [
+        "PEP_EDD",
+        "SOW_INCONSISTENT"
+      ],
+      "missed": [],
+      "extra": [],
+      "status": "needs info",
+      "seconds": 0.009,
+      "llm_calls": 0,
+      "pii_replacements": 20,
+      "leaked_values": 0
+    },
+    {
+      "pack": "06_viktor_watchlist",
+      "expected": [
+        "SANCTIONS_POSSIBLE_MATCH"
+      ],
+      "found": [
+        "SANCTIONS_POSSIBLE_MATCH"
+      ],
+      "missed": [],
+      "extra": [],
+      "status": "escalate",
+      "seconds": 0.008,
+      "llm_calls": 0,
+      "pii_replacements": 21,
+      "leaked_values": 0
+    },
+    {
+      "pack": "07_saffron_corporate_clean",
+      "expected": [],
+      "found": [],
+      "missed": [],
+      "extra": [],
+      "status": "ready for review",
+      "seconds": 0.007,
+      "llm_calls": 0,
+      "pii_replacements": 13,
+      "leaked_values": 0
+    },
+    {
+      "pack": "08_cobalt_corporate_ubo_gap",
+      "expected": [
+        "LICENCE_EXPIRED",
+        "UBO_ID_MISSING"
+      ],
+      "found": [
+        "LICENCE_EXPIRED",
+        "UBO_ID_MISSING"
+      ],
+      "missed": [],
+      "extra": [],
+      "status": "blocked",
+      "seconds": 0.006,
+      "llm_calls": 0,
+      "pii_replacements": 9,
+      "leaked_values": 0
+    },
+    {
+      "pack": "09_priya_address_mismatch",
+      "expected": [
+        "ADDRESS_MISMATCH"
+      ],
+      "found": [
+        "ADDRESS_MISMATCH"
+      ],
+      "missed": [],
+      "extra": [],
+      "status": "needs info",
+      "seconds": 0.008,
+      "llm_calls": 0,
+      "pii_replacements": 21,
+      "leaked_values": 0
+    },
+    {
+      "pack": "10_fatima_variants_clean",
+      "expected": [],
+      "found": [],
+      "missed": [],
+      "extra": [],
+      "status": "ready for review",
+      "seconds": 0.008,
+      "llm_calls": 0,
+      "pii_replacements": 21,
+      "leaked_values": 0
+    },
+    {
+      "pack": "11_daniel_name_mismatch",
+      "expected": [
+        "NAME_MISMATCH"
+      ],
+      "found": [
+        "NAME_MISMATCH"
+      ],
+      "missed": [],
+      "extra": [],
+      "status": "needs info",
+      "seconds": 0.009,
+      "llm_calls": 0,
+      "pii_replacements": 21,
+      "leaked_values": 0
+    },
+    {
+      "pack": "12_chen_missing_poa_sow",
+      "expected": [
+        "DOC_MISSING:proof_of_address",
+        "DOC_MISSING:source_of_wealth"
+      ],
+      "found": [
+        "DOC_MISSING:proof_of_address",
+        "DOC_MISSING:source_of_wealth"
+      ],
+      "missed": [],
+      "extra": [],
+      "status": "blocked",
+      "seconds": 0.007,
+      "llm_calls": 0,
+      "pii_replacements": 17,
+      "leaked_values": 0
+    }
+  ]
+}

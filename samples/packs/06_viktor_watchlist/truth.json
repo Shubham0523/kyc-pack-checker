@@ -1,0 +1,19 @@
+{
+  "id": "06_viktor_watchlist",
+  "kind": "individual",
+  "story": "Name is a close match to an entry on the (synthetic) watchlist.",
+  "expected": [
+    "SANCTIONS_POSSIBLE_MATCH"
+  ],
+  "as_of": "2026-12-01",
+  "pii_values": [
+    "+971 50 123 4567",
+    "12 Dec 1975",
+    "784-1975-9001284-3",
+    "AE07 0331 2345 6789 0123 456",
+    "Apartment 1204, Palm Crest Tower, Marina Walk, Dubai",
+    "D9001284",
+    "Viktor Drazenko",
+    "aisha.rahman@example.com"
+  ]
+}

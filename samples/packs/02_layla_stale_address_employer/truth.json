@@ -1,0 +1,20 @@
+{
+  "id": "02_layla_stale_address_employer",
+  "kind": "individual",
+  "story": "Proof of address is 5 months old; source-of-wealth letter names a different employer from the payslip and salary credits.",
+  "expected": [
+    "POA_STALE",
+    "EMPLOYER_MISMATCH"
+  ],
+  "as_of": "2026-12-01",
+  "pii_values": [
+    "+971 50 123 4567",
+    "02 Jun 1988",
+    "784-1988-7731045-1",
+    "AE07 0331 2345 6789 0123 456",
+    "Apartment 1204, Palm Crest Tower, Marina Walk, Dubai",
+    "Layla Mansour",
+    "P7731045",
+    "layla.m@example.com"
+  ]
+}
